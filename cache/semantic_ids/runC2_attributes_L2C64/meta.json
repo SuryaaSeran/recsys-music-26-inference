@@ -1,0 +1,39 @@
+{
+  "ckpt": "models/rqvae/runC2_attributes_L2C64/final_model.pth",
+  "parquet": "third_party/semantic-ids-llm/data/output/TalkPlay_items_attributes_qwen3.parquet",
+  "n_tracks": 46579,
+  "codebook_quantization_levels": 2,
+  "codebook_size": 64,
+  "item_embedding_dim": 1024,
+  "per_level": [
+    {
+      "level": 0,
+      "n_used": 64,
+      "min": 59,
+      "max": 1958,
+      "median": 635,
+      "mean": 727.796875
+    },
+    {
+      "level": 1,
+      "n_used": 64,
+      "min": 59,
+      "max": 1711,
+      "median": 737,
+      "mean": 727.796875
+    }
+  ],
+  "leaf_stats": {
+    "n_unique_ids": 2544,
+    "n_possible_ids": 4096,
+    "tracks_per_id_min": 1,
+    "tracks_per_id_p25": 6,
+    "tracks_per_id_median": 14,
+    "tracks_per_id_p75": 25,
+    "tracks_per_id_p99": 83,
+    "tracks_per_id_max": 221,
+    "singletons": 162,
+    "ids_with_ge10_tracks": 1570,
+    "ids_with_ge50_tracks": 139
+  }
+}
